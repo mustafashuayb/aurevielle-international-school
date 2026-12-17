@@ -1,0 +1,9 @@
+body {
+    background-color:aqua;
+    color: rgba(0, 0, 128, 0.600);
+    border: 10px solid black;
+    margin: 0px;
+    min-height: 100vh;
+    max-height: fit-content;
+    border: sticky;
+}
