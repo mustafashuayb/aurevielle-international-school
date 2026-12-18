@@ -1,0 +1,18 @@
+body {
+    background-color: navy;
+    min-height: 100vh;
+    color: white;
+}
+
+table,
+th,
+td {
+    border: 5px solid rgba(127, 127, 127, 0.5);
+    color: white;
+    border-collapse: separate;
+    padding: 20px;
+}
+
+caption {
+    color:black
+}

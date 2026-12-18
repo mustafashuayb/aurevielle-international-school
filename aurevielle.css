@@ -1,6 +1,6 @@
 body {
-    background-color:rgb(0, 150, 150);
-    color: rgba(0, 0, 128, 0.600);
+    background-color: navy;
+    color: rgba(255, 255, 255, 0.500);
     border: 10px solid rgb(255, 255, 255);
     margin: 0px;
     min-height: 100vh;
@@ -16,10 +16,11 @@ h1 {
 
 p {
     color:rgb(255, 255, 255);
-    background-color: rgb(0,0,0);
-    border: 3px solid white;
+    background-color: rgba(0, 255, 200, 0.500);
+    border: 3px solid black;
 }
 
 div {
-    border: 3px black
+    margin: 50px;
+    padding: 10px;
 }
