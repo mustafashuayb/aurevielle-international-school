@@ -1,26 +1,37 @@
 body {
     background-color: navy;
-    color: rgba(255, 255, 255, 0.500);
-    border: 10px solid rgb(255, 255, 255);
+    color: rgba(255, 255, 255, 0.85);
+    border: 10px solid #e0f2fe;
     margin: 0px;
     min-height: 100vh;
     max-height: fit-content;
 }
 
 h1 {
-    color: rgb(180, 0, 0);
-    border-collapse: collapse;
-    border: 3px solid rgb(102, 190, 220);
-    background-color: rgb(0, 200, 0);
+    color: #0f172a;
+    border: 3px solid #7dd3fc;
+    background-color: #38bdf8;
 }
 
 p {
-    color:rgb(255, 255, 255);
-    background-color: rgba(0, 255, 200, 0.500);
-    border: 3px solid black;
+    color: #f8fafc;
+    background-color: rgba(30, 58, 138, 0.75);
+    border: 3px solid #60a5fa;
 }
 
 div {
     margin: 50px;
     padding: 10px;
+}
+
+.navbar {
+    position: sticky;
+    font-size: 20px;
+    background-color: #020617;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    gap: 16px;
+    padding: 12px 20px;
+    border-bottom: 2px solid #38bdf8;
 }
