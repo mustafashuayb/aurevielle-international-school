@@ -1,208 +1,152 @@
 <!DOCTYPE html>
 <html>
     <head>
+        <meta charset="UTF-8">
         <title>Aurevielle's Timetable</title>
         <link rel="stylesheet" href="timetable.css">
         <style>
-
-            #math::before {
-                content: "📘📐";
-            }
-
-            #english::before {
-                content: "📕✍️";
-            }
-
-            #science::before {
-                content: "📗🧪";
-            }
-
-            #history::before {
-                content: "📙🏛️";
-            }
-
-            #ict::before {
-                content: "📓💻";
-            }
-
-            #celebration::before {
-                content: "🎉🎉";
-            }
-
-            #celebration::after {
-                content: "🎉🎉";
-            }
-
-            #breakfast::before {
-                content: "😋🍽️";
-            }
-
+            .math::before { content: "📘📐 "; }
+            .english::before { content: "📕✍️ "; }
+            .science::before { content: "📗🧪 "; }
+            .history::before { content: "📙🏛️ "; }
+            .ict::before { content: "📓💻 "; }
+            .celebration::before { content: "🎉🎉 "; }
+            .celebration::after { content: " 🎉🎉"; }
+            .breakfast::before { content: "😋🍽️ "; }
         </style>
     </head>
 
     <body>
+        <nav class="navbar">
+            <a href="aurevielle.html">Home</a>
+            <a href="timetable.html">Schedule</a>
+            <a href="about.html">Sign Up</a>
+        </nav>
 
         <div>
             <h1>Our Timetable</h1>
         </div>
 
         <div>
-        <p>
-            In our school, we value responsibility, so we leave students with this time table 
-            so they are able to adjust their schedules accordingly. This timetable applies to all 
-            classes, whether you are in first grade or twelfth (year 1 or year 12).
-        </p>
+            <p>
+                In our school, we value responsibility, so we leave students with this timetable 
+                so they are able to adjust their schedules accordingly. This timetable applies to all 
+                classes, whether you are in first grade or twelfth (year 1 or year 12).
+            </p>
         </div>
 
-
         <div>
-        <table>
-            <caption>Timetable</caption>
+            <table>
+                <caption>Timetable</caption>
 
-            <thead>
-            <tr>
-                <th>  X  </th>
-                <th>Monday</th>
-                <th>Tuesday</th>
-                <th>Wednesday</th>
-                <th>Thursday</th>
-                <th>Friday</th>
-            </tr>
-            </thead>
+                <thead>
+                    <tr>
+                        <th>Time</th>
+                        <th>Monday</th>
+                        <th>Tuesday</th>
+                        <th>Wednesday</th>
+                        <th>Thursday</th>
+                        <th>Friday</th>
+                    </tr>
+                </thead>
 
-            <tbody>
+                <tbody>
+                    <tr>
+                        <td class="time">7:00-7:30</td>
+                        <td class="math">Math</td>
+                        <td class="english">English</td>
+                        <td class="science">Science</td>
+                        <td class="history">History</td>
+                        <td class="celebration">No Early Class on Friday!</td>
+                    </tr>
 
-            <tr>
-                <td id="time">7:00-7:30</td>
+                    <tr>
+                        <td class="time">7:45-8:15</td>
+                        <td class="english">English</td>
+                        <td class="science">Science</td>
+                        <td class="history">History</td>
+                        <td class="math">Math</td>
+                        <td class="ict">Coding (ICT)</td>
+                    </tr>
 
-                <td id="math">Math</td>
-                <td id="english">English</td>
-                <td id="science">Science</td>
-                <td id="history">History</td>
-                <td id="celebration">No Early Class on Friday!</td>
-            </tr>
+                    <tr>
+                        <td class="time">8:30-9:00</td>
+                        <td class="science">Science</td>
+                        <td class="history">History</td>
+                        <td class="math">Math</td>
+                        <td class="ict">Coding (ICT)</td>
+                        <td class="english">English</td>
+                    </tr>
 
-            <tr>
-                <td id="time">7:45-8:15</td>
+                    <tr>
+                        <td class="time">9:00-9:45</td>
+                        <td class="breakfast" colspan="5">Breakfast</td>
+                    </tr>
 
-                <td id="english">English</td>
-                <td id="science">Science</td>
-                <td id="history">History</td>
-                <td id="math">Math</td>
-                <td id="ict">Coding (ICT)</td>
-            </tr>
+                    <tr>
+                        <td class="time">10:00-10:30</td>
+                        <td class="history">History</td>
+                        <td class="math">Math</td>
+                        <td class="ict">Coding (ICT)</td>
+                        <td class="english">English</td>
+                        <td class="science">Science</td>
+                    </tr>
 
-            <tr>
-                <td id="time">8:30-9:00</td>
+                    <tr>
+                        <td class="time">10:45-11:15</td>
+                        <td class="ict">Coding</td>
+                        <td class="ict">Coding</td>
+                        <td class="english">English</td>
+                        <td class="science">Science</td>
+                        <td class="math">Math</td>
+                    </tr>
+                    
+                    <tr>
+                        <td class="time">11:30-12:00</td>
+                        <td class="qr">Quiet Reading</td>
+                        <td class="debate">Debating</td>
+                        <td class="football">Football</td>
+                        <td class="chess">Chess</td>
+                        <td class="basketball">Basketball</td>
+                    </tr>
 
-                <td id="science">Science</td>
-                <td id="history">History</td>
-                <td id="math">Math</td>
-                <td id="ict">Coding (ICT)</td>
-                <td id="english">English</td>
-            </tr>
+                    <tr>
+                        <td class="time">12:15-12:45</td>
+                        <td class="il" colspan="5">Islamic Learning</td>
+                    </tr>
 
-            <tr>
-                <td id="time">9:00-9:45</td>
+                    <tr>
+                        <td class="time">1:00-1:30</td>
+                        <td class="pray_dhuhr" colspan="4">Praying</td>
 
-                <td id="breakfast">Breakfast</td>
-                <td id="breakfast">Breakfast</td>
-                <td id="breakfast">Breakfast</td>
-                <td id="breakfast">Breakfast</td>
-                <td id="breakfast">Breakfast</td>
-            </tr>
+                        <td class="pray_dhuhr">Praying (Jumu'ah)</td>
+                    </tr>
 
-            <tr>
-                <td id="time">10:00-10:30</td>
+                    <tr>
+                        <td class="time">1:45-2:20</td>
+                        <td class="lunch" colspan="5">Lunch</td>
+                    </tr>
 
-                <td id="history">History</td>
-                <td id="math">Math</td>
-                <td id="ict">Coding (ICT)</td>
-                <td id="english">English</td>
-                <td id="science">Science</td>
-            </tr>
-            <tr>
-                <td id="time">10:45-11:15</td>
+                    <tr>
+                        <td class="time">2:20-2:30</td>
+                        <td class="home" colspan="5">Time to go Home</td>
+                    </tr>
 
-                <td id="ict">Coding</td>
-                <td id="ict">Coding</td>
-                <td id="english">English</td>
-                <td id="science">Science</td>
-                <td id="math">Math</td>
-            </tr>
-            
-            <tr>
-                <td id="time">11:30-12:00</td>
+                    <tr>
+                        <td class="time">2:45-3:45</td>
+                        <td class="asa" colspan="5">After School Activities</td>
+                    </tr>
 
-                <td id=qr>Quiet Reading</td>
-                <td id="debate">Debating</td>
-                <td id="football">Football</td>
-                <td id="chess">Chess</td>
-                <td id="basketball">Basketball</td>
-            </tr>
+                    <tr>
+                        <td class="time">4:00-4:30</td>
+                        <td class="pray_asr" colspan="5">Praying</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
 
-            <tr>
-                <td id="time">12:15-12:45</td>
-
-                <td id="il">Islamic Learning</td>
-                <td id="il">Islamic Learning</td>
-                <td id="il">Islamic Learning</td>
-                <td id="il">Islamic Learning</td>
-                <td id="il">Islamic Learning</td>
-            </tr>
-
-            <tr>
-                <td id="time">1:00-1:30</td>
-
-                <td id="pray_dhuhr">Praying</td>
-                <td id="pray_dhuhr">Praying</td>
-                <td id="pray_dhuhr">Praying</td>
-                <td id="pray_dhuhr">Praying</td>
-                <td id="pray_dhuhr">Praying (Jumu'ah)</td>
-            </tr>
-
-            <tr>
-                <td id="time">1:45-2:20</td>
-
-                <td id="lunch">Lunch</td>
-                <td id="lunch">Lunch</td>
-                <td id="lunch">Lunch</td>
-                <td id="lunch">Lunch</td>
-                <td id="lunch">Lunch</td>
-            </tr>
-
-            <tr>
-                <td id="time">2:20-2:30</td>
-                
-                <td id="home">Time to go Home</td>
-                <td id="home">Time to go Home</td>
-                <td id="home">Time to go Home</td>
-                <td id="home">Time to go Home</td>
-                <td id="home">Time to go Home</td>
-            </tr>
-
-            <tr>
-                <td id="time">2:45-3:45</td>
-
-                <td id="asa">After School Activies</td>
-                <td id="asa">After School Activies</td>
-                <td id="asa">After School Activies</td>
-                <td id="asa">After School Activies</td>
-                <td id="asa">After School Activies</td>
-            </tr>
-
-            <tr>
-                <td id="time">4:00-4:30</td>
-
-                <td id="pray_asr">Praying</td>
-                <td id="pray_asr">Praying</td>
-                <td id="pray_asr">Praying</td>
-                <td id="pray_asr">Praying</td>
-                <td id="pray_asr">Praying</td>
-            </tr>
-            </tbody>
-        </table>
-    </div>
-    CLick this link if you have any questions: <a href="explanations.html">Explanations</a>
+        <div class="footer-note">
+            Click this link if you have any questions: <a href="explanations.html">Explanations</a>
+        </div>
     </body>
 </html>
