@@ -2,8 +2,6 @@ body {
     background-color: navy;
     color: rgba(255, 255, 255, 0.85);
     margin: 0px;
-    min-height: 100vh;
-    max-height: fit-content;
 }
 
 div {
@@ -12,7 +10,7 @@ div {
 }
 
 p {
-    color:rgba(0, 149, 255, 0.598);
+    color:rgb(0, 149, 255);
     text-align: center;
 }
 
@@ -20,8 +18,8 @@ form {
     border: 5px solid rgba(96, 165, 250, 0.45);
     padding: 10px;
     line-height: 2rem;
-    color: #6db1f5;
-    background-color: rgba(0, 81, 255, 0.598);
+    color: #e7ebf0;
+    background-color: #24409cbe;
     padding-left: 20px;
 }
 
