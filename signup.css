@@ -1,7 +1,6 @@
 body {
     background-color: navy;
     color: rgba(255, 255, 255, 0.85);
-    border: 10px solid #e0f2fe;
     margin: 0px;
     min-height: 100vh;
     max-height: fit-content;
@@ -22,7 +21,7 @@ form {
     line-height: 2rem;
 }
 h1 {
-    color: #e0f2fe;
+    color: #66c2ff;
     text-decoration: 2px underline #38bdf8;
     text-decoration-style: double;
     text-align: center;
