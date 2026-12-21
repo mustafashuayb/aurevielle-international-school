@@ -1,4 +1,24 @@
 /* I went to Developer Profile Card to find the size they used*/
+.grid {
+  max-width: max-content;
+  margin: 40px auto;
+  gap: 24px;
+  display: grid;
+  grid-template-columns: repeat(2, 280fr); /* i need to learn what this means... */
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
 .profile-card {
   width: 280px;
   margin: 40px auto;
