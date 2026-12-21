@@ -19,46 +19,68 @@
             </p>
         </div>
 
-        <form>
-            <label for="input1">Enter your child's full name: </label>
-            <input id="input1" placeholder="Full Name">
-            <br>
+        <form method="post">
+            <fieldset>
+                <legend>Child Information</legend>
 
-            <label for="input2">Enter your child's age: </label>
-            <input id="input2" placeholder="Age">
-            <br>
+                <label for="input1">Enter your child's full name:</label>
+                <input id="input1" name="child-name" placeholder="Full Name" required>
 
-            <label for="input3">Enter your child's date of birth: </label>
-            <input id="input3" placeholder="Date of Birth">
-            <br>
+                <label for="input2">Enter your child's age:</label>
+                <input id="input2" name="child-age" type="number" min="1" max="18" placeholder="Age" required>
 
-            <label for="input4">Enter your child's gender: </label>
-            <input id="input4" placeholder="Gender">
-            <br>
+                <label for="input3">Enter your child's date of birth:</label>
+                <input id="input3" name="child-birth-date" type="date" required>
 
-            <label for="input5">Enter your child's grade: </label>
-            <input id="input5" placeholder="Grade">
-            <br>
+                <label for="input4">Enter your child's gender:</label>
+                <select id="input4" name="child-gender" required>
+                    <option value="">Choose a gender</option>
+                    <option value="female">Female</option>
+                    <option value="male">Male</option>
+                    <option value="other">Other</option>
+                </select>
 
-            <label for="input6">Enter Mom's full name: *optional* </label>
-            <input id="input6" placeholder="Mom Full Name">
-            <br>
+                <label for="input5">Enter your child's grade:</label>
+                <select id="input5" name="child-grade" required>
+                    <option value="">Choose a grade</option>
+                    <option value="year-1">Year 1</option>
+                    <option value="year-2">Year 2</option>
+                    <option value="year-3">Year 3</option>
+                    <option value="year-4">Year 4</option>
+                    <option value="year-5">Year 5</option>
+                    <option value="year-6">Year 6</option>
+                    <option value="year-7">Year 7</option>
+                    <option value="year-8">Year 8</option>
+                    <option value="year-9">Year 9</option>
+                    <option value="year-10">Year 10</option>
+                    <option value="year-11">Year 11</option>
+                    <option value="year-12">Year 12</option>
+                </select>
+            </fieldset>
 
-            <label for="input7">Enter Dad's full name: *optional*</label>
-            <input id="input7" placeholder="Dad Full Name">
-            <br>
+            <fieldset>
+                <legend>Parent and Health Information</legend>
 
-            <label for="input8">Enter Mom's/Dad's phone number: *optional*</label>
-            <input id="input8" placeholder="Phone Number">
-            <br>
-            <label for="input9">Enter Home Address: *optional*</label>
-            <input id="input9" placeholder="Address">
-            <br>
+                <label for="input6">Enter Mom's full name: *optional*</label>
+                <input id="input6" name="mom-name" placeholder="Mom Full Name">
 
-            <label for="input10">List any allergies/sicknesses we should know about: </label>
-            <input id="input10" placeholder="Allergies/Sickness">
-            <br>
+                <label for="input7">Enter Dad's full name: *optional*</label>
+                <input id="input7" name="dad-name" placeholder="Dad Full Name">
 
+                <label for="input8">Enter Mom's/Dad's phone number: *optional*</label>
+                <input id="input8" name="parent-phone" type="tel" placeholder="Phone Number">
+
+                <label for="input9">Enter Home Address: *optional*</label>
+                <textarea id="input9" name="home-address" rows="3" placeholder="Address"></textarea>
+
+                <label for="input10">List any allergies/sicknesses we should know about:</label>
+                <textarea id="input10" name="allergies-sicknesses" rows="4" placeholder="Allergies/Sickness"></textarea>
+            </fieldset>
+
+            <div class="form-buttons">
+                <button type="submit">Submit Enquiry</button>
+                <button type="reset">Clear Form</button>
+            </div>
         </form>
 
         <div>
