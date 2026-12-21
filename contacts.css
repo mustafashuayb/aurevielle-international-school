@@ -1,0 +1,21 @@
+body {
+    background-color: navy;
+    color: rgba(255, 255, 255, 0.85);
+    margin: 0px;
+    min-height: 100vh;
+    max-height: fit-content;
+}
+
+h1 {
+    color: #0f172a;
+    border: 3px solid #7dd3fc;
+    background-color: #38bdf8;
+    text-align: center;
+}
+
+p {
+    color: #f8fafc;
+    background-color: rgba(30, 58, 138, 0.75);
+    border: 3px solid #60a5fa;
+}
+
