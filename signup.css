@@ -18,4 +18,11 @@ p {
 
 form {
     border: 5px solid rgba(96, 165, 250, 0.45);
+    padding: 10px;
+}
+h1 {
+    color: #e0f2fe;
+    text-decoration: 2px underline #38bdf8;
+    text-decoration-style: double;
+    text-align: center;
 }
