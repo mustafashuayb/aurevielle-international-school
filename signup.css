@@ -22,7 +22,7 @@ form {
     line-height: 2rem;
     color: #6db1f5;
     background-color: rgba(0, 81, 255, 0.598);
-    text-align: center;
+    padding-left: 20px;
 }
 
 h1 {
