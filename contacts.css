@@ -23,3 +23,24 @@ p {
 div {
     margin: 45px;
 }
+
+.navbar {
+    position: sticky;
+    font-size: 20px;
+    background-color: #020617;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    gap: 16px;
+    padding: 12px 20px;
+    border-bottom: 2px solid #38bdf8;
+}
+
+.navbar a {
+    color: #e0f2fe;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    color: #38bdf8;
+}

@@ -36,6 +36,15 @@ td {
     text-align: center;
 }
 
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 900px;
+}
+
 th {
     background-color: rgba(30, 58, 138, 0.85);
     color: #e0f2fe;
