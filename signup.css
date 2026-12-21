@@ -1,0 +1,23 @@
+body {
+    background-color: navy;
+    color: rgba(255, 255, 255, 0.85);
+    border: 10px solid #e0f2fe;
+    margin: 0px;
+    min-height: 100vh;
+    max-height: fit-content;
+}
+
+div {
+    margin: 45px;
+    padding: 10px;
+}
+
+p {
+    color: #f8fafc;
+}
+
+
+
+form {
+    border: 5px solid rgba(96, 165, 250, 0.45);
+}
