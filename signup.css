@@ -20,7 +20,9 @@ form {
     border: 5px solid rgba(96, 165, 250, 0.45);
     padding: 10px;
     line-height: 2rem;
-    color: #f8fafc;
+    color: #6db1f5;
+    background-color: rgba(0, 81, 255, 0.598);
+    text-align: center;
 }
 
 h1 {
