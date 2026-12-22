@@ -26,6 +26,14 @@ body {
     color: #38bdf8;
 }
 
+.site-footer {
+    background-color: #020617;
+    border-top: 2px solid #38bdf8;
+    color: #e0f2fe;
+    padding: 20px;
+    text-align: center;
+}
+
 table,
 th,
 td {
