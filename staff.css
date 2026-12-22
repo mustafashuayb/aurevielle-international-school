@@ -1,3 +1,15 @@
+body {
+  background-color: navy;
+  color: rgba(255, 255, 255, 0.85);
+  margin: 0px;
+  min-height: 100vh;
+  max-height: fit-content;
+}
+
+
+
+
+
 /* I went to Developer Profile Card to find the size they used*/
 .grid {
   max-width: max-content;
@@ -7,17 +19,6 @@
   grid-template-columns: repeat(2, 280fr); /* i need to learn what this means... */
 
 }
-
-
-
-
-
-
-
-
-
-
-
 
 .profile-card {
   width: 280px;
