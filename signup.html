@@ -62,20 +62,23 @@
             </fieldset>
 
             <fieldset>
-                <legend>Parent and Health Information</legend>
+                <legend>Parent Information</legend>
 
-                <label for="input6">Enter Mom's full name: *optional*</label>
-                <input id="input6" name="mom-name" placeholder="Mom Full Name">
+                <label for="input6">Enter Mom's full name:</label>
+                <input id="input6" name="mom-name" placeholder="Mom Full Name" required>
 
-                <label for="input7">Enter Dad's full name: *optional*</label>
-                <input id="input7" name="dad-name" placeholder="Dad Full Name">
+                <label for="input7">Enter Dad's full name:</label>
+                <input id="input7" name="dad-name" placeholder="Dad Full Name" required>
 
-                <label for="input8">Enter Mom's/Dad's phone number: *optional*</label>
-                <input id="input8" name="parent-phone" type="tel" placeholder="Phone Number">
+                <label for="input8">Enter Mom's/Dad's phone number:</label>
+                <input id="input8" name="parent-phone" type="tel" placeholder="Phone Number" required>
 
                 <label for="input9">Enter Home Address: *optional*</label>
                 <textarea id="input9" name="home-address" rows="3" placeholder="Address"></textarea>
+            </fieldset>
 
+            <fieldset>
+                <legend>Health Information</legend>
                 <label for="input10">List any allergies/sicknesses the school should know about:</label>
                 <textarea id="input10" name="allergies-sicknesses" rows="4" placeholder="Allergies/Sickness"></textarea>
             </fieldset>
