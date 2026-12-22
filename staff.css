@@ -52,14 +52,14 @@ a:hover {
 }
 
 
-/* I went to Developer Profile Card to find the size they used*/
+/* Developer Profile Card was used to find the size they used */
 .grid {
   max-width: max-content;
   margin: 40px auto;
   padding: 10px;
   gap: 24px;
   display: grid;
-  grid-template-columns: repeat(2, 280fr); /* i need to learn what this means... */
+  grid-template-columns: repeat(2, 280fr); /* This grid column value controls the layout */
   border-radius: 24px;
 }
 
