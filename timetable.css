@@ -34,6 +34,35 @@ body {
     text-align: center;
 }
 
+.site-footer p {
+    background: none;
+    border: none;
+    margin: 0;
+    padding: 0;
+    color: #e0f2fe;
+}
+
+.social-links {
+    margin: 12px 0 0;
+    padding: 0;
+    border: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.social-links a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.social-links a:hover {
+    color: #bae6fd;
+    text-decoration: underline;
+}
+
 table,
 th,
 td {
