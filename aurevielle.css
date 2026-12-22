@@ -27,7 +27,8 @@ p {
 }
 
 div {
-
+    margin: 50px;
+    padding: 10px;
 }
 
 .navbar {
