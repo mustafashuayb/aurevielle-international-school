@@ -7,8 +7,8 @@ body {
 }
 
 h1 {
-  background-color: rgb(188, 224, 255);
-  color: whitesmoke;
+  color: #0f172a;
+  background-color: #38bdf8;
   text-align: center;
   text-decoration: underline;
 }
@@ -22,6 +22,10 @@ div {
   margin: 50px;
   padding: 10px;
   border: 3px solid #60a5fa;
+}
+
+h2 {
+  color: rgb(142, 167, 250);
 }
 
 
