@@ -10,13 +10,11 @@ h1 {
   background-color: rgb(188, 224, 255);
   color: whitesmoke;
   text-align: center;
-  text-decoration: #60a5fa underline;
+  text-decoration: underline;
 }
 
 p {
   color: antiquewhite;
-  background-color:rgb(37, 63, 118);
-  border-radius: 75%;
   padding: 10px;
 }
 
