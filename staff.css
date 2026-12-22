@@ -1,31 +1,30 @@
 body {
-  background-color: navy;
-  color: rgba(255, 255, 255, 0.85);
+  background-color: #071a2f;
+  color: #e2e8f0;
   margin: 0px;
   min-height: 100vh;
   max-height: fit-content;
 }
 
 h1 {
-  color: #0f172a;
-  background-color: #38bdf8;
+  color: #f0f9ff;
+  background-color: #0b4a76;
   text-align: center;
-  text-decoration: underline;
 }
 
 p {
-  color: antiquewhite;
+  color: #cbd5e1;
   padding: 10px;
 }
 
 div {
   margin: 50px;
   padding: 10px;
-  border: 3px solid #60a5fa;
+  border: 3px solid #38bdf8;
 }
 
 h2 {
-  color: rgb(142, 167, 250);
+  color: #bfdbfe;
 }
 
 
@@ -43,10 +42,10 @@ h2 {
   width: 280px;
   margin: 40px auto;
   padding: 24px 20px;
-  background-color: rgba(48, 81, 143, 0.800);
-  border: 1px solid rgb(0, 0, 0);
-  border-radius: 16px;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  background-color: #12385f;
+  border: 1px solid #60a5fa;
+  border-radius: 10%;
+  box-shadow: 0 8px 24px rgba(2, 132, 199, 0.18);
   text-align: center;
   font-family: sans-serif;
 }
@@ -59,19 +58,18 @@ h2 {
   object-fit: cover;
   object-position: top;
   border-radius: 50%;
-  border: 3px solid whitesmoke;
+  border: 3px solid #bae6fd;
 }
 
 .profile-name {
   margin: 0 0 6px;
   font-size: 1.25rem;
-  color: aquamarine; 
-  text-decoration: rgb(37, 63, 118) dotted;
+  color: #e0f2fe;
 }
 
 .profile-role {
   margin: 0;
   font-size: 0.9rem;
-  color: rgb(31, 24, 135);
+  color: #93c5fd;
 }
 
