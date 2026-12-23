@@ -57,18 +57,14 @@ div {
     margin: 20px 45px;
 }
 
-.banner {
-    padding: 0;
-}
-
-.responsive-image {
+.page-banner {
     display: block;
     width: 100%;
-    height: clamp(220px, 35vw, 360px);
+    max-height: 400px;
     object-fit: cover;
     border-radius: 12px;
     border: 1px solid #60a5fa;
-    box-sizing: border-box;
+    margin: 20px 0;
 }
 
 .contact-grid {

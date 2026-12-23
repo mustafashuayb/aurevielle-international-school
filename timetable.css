@@ -33,38 +33,14 @@ a {
     text-decoration: underline;
 }
 
-.campus-activities {
-    background-color: #12385f;
-    border: 1px solid #60a5fa;
-    border-radius: 12px;
-    padding: 20px;
-}
-
-.campus-activities h2 {
-    color: #f0f9ff;
-    text-align: center;
-}
-
-.image-gallery {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 20px;
-}
-
-.responsive-image {
+.page-banner {
     display: block;
     width: 100%;
-    height: clamp(200px, 28vw, 300px);
+    max-height: 400px;
     object-fit: cover;
     border-radius: 12px;
     border: 1px solid #60a5fa;
-    box-sizing: border-box;
-}
-
-@media (max-width: 700px) {
-    .image-gallery {
-        grid-template-columns: 1fr;
-    }
+    margin: 20px 0;
 }
 
 .site-footer {
