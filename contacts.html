@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html>
     <head>
+        <meta charset="UTF-8">
         <title>Contacts</title>
         <link rel="stylesheet" href="contacts.css">
     </head>
@@ -18,31 +19,83 @@
 
         <div>
             <p>
-                If you have any more questions, talk to these people:
+                Have questions about admissions, classes, or student life? Reach out to our leadership team by phone, WhatsApp, or email—or send us a message below!
             </p>
         </div>
 
+        <h2>Leadership &amp; School Contacts</h2>
+
+        <div class="contact-grid">
+            <div class="contact-card">
+                <h3>Principal's Office</h3>
+                <p>
+                    Phone: <a href="tel:0796644342">0796 644 342</a><br>
+                    WhatsApp: <a href="https://wa.me" target="_blank">011 657 9088</a><br>
+                    Email: <a href="mailto:principal@aurevielle.org">principal@aurevielle.org</a>
+                </p>
+            </div>
+
+            <div class="contact-card">
+                <h3>Headmaster's Office</h3>
+                <p>
+                    Phone: <a href="tel:0728541658">0728 541 658</a><br>
+                    WhatsApp: <a href="https://wa.me" target="_blank">011 605 5861</a><br>
+                    Email: <a href="mailto:headmaster@aurevielle.org">headmaster@aurevielle.org</a>
+                </p>
+            </div>
+
+            <div class="contact-card">
+                <h3>Main School Reception</h3>
+                <p>
+                    School Phone: <a href="tel:0116073934">011 607 3934</a><br>
+                    General Email: <a href="mailto:info@aurevielle.org">info@aurevielle.org</a><br>
+                    Admissions: <a href="mailto:admissions@aurevielle.org">admissions@aurevielle.org</a>
+                </p>
+            </div>
+        </div>
+
+        <h2>Office &amp; Support Hours</h2>
+
         <div>
             <p>
-                Principal's Phone: 0796 644 342
-                <br>
-                Principal's WhatsApp: 011 657 9088
-                <br>
-                Headmaster's Phone: 0728 541 658
-                <br>
-                Headmaster's WhatsApp: 011 605 5861
-                <br>
-                School's Phone Number: 011 607 3934
+                <strong>Monday - Thursday:</strong> 7:00 AM - 4:30 PM<br>
+                <strong>Friday:</strong> 7:00 AM - 1:00 PM<br>
+                <strong>Online Support:</strong> Available for international families across time zones via email and WhatsApp.
             </p>
+        </div>
+
+        <h2>Send Us a Message</h2>
+
+        <div>
+            <form class="contact-form">
+                <label for="name">Your Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                <label for="topic">Who would you like to reach?</label>
+                <select id="topic" name="topic">
+                    <option value="general">General School Inquiry</option>
+                    <option value="principal">Principal's Office</option>
+                    <option value="headmaster">Headmaster's Office</option>
+                    <option value="admissions">Admissions &amp; Online Classes</option>
+                </select>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Write your question here..." required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
         </div>
 
         <footer class="site-footer">
             <p>&copy; 2026 Aurevielle International School</p>
             <div class="social-links">
-                <a href="https://www.instagram.com/" target="_blank">Instagram</a>
-                <a href="https://www.facebook.com/" target="_blank">Facebook</a>
-                <a href="https://x.com/" target="_blank">X (Twitter)</a>
-                <a href="https://www.youtube.com/" target="_blank">YouTube</a>
+                <a href="https://instagram.com" target="_blank">Instagram</a>
+                <a href="https://facebook.com" target="_blank">Facebook</a>
+                <a href="https://x.com" target="_blank">X (Twitter)</a>
+                <a href="https://youtube.com" target="_blank">YouTube</a>
             </div>
         </footer>
     </body>
