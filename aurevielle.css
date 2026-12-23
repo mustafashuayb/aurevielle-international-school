@@ -16,6 +16,24 @@ body {
     padding: 5px
 }
 
+.responsive-image {
+    display: block;
+    width: 100%;
+    height: clamp(220px, 35vw, 360px);
+    object-fit: cover;
+    border-radius: 12px;
+    border: 1px solid #60a5fa;
+    box-sizing: border-box;
+}
+
+.image-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin: 20px 0 0;
+    padding: 0;
+}
+
 h1 {
     color: #f0f9ff;
     border: 1px solid #60a5fa;
@@ -113,6 +131,12 @@ a:hover {
 
 .special {
     color: #38bdf8;
+}
+
+@media (max-width: 700px) {
+    .image-row {
+        grid-template-columns: 1fr;
+    }
 }
 
 
