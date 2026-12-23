@@ -43,6 +43,7 @@ div {
     top: 0;
     z-index: 100;
     display: flex;
+    justify-content: space-around;
     gap: 16px;
     padding: 12px 20px;
     border-bottom: 2px solid #38bdf8;
@@ -51,6 +52,7 @@ div {
 .navbar a {
     color: #e0f2fe;
     text-decoration: none;
+    border: 1px solid transparent;
 }
 
 .navbar a:hover {
