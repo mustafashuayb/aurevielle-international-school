@@ -5,19 +5,16 @@ body {
     min-height: 100vh;
 }
 
-.hero {
-    background-image: 
-        linear-gradient(rgba(7, 26, 47, 0.72), rgba(7, 26, 47, 0.85)),
-        url("images/school.jpg");
-
-    
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    padding: 60px 20px;
-    border-bottom: 2px solid #38bdf8;
+.school-photo {
+    display: block;
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 1px solid #60a5fa;
+    margin-top: 20px;
+    padding: 5px
 }
-
 
 h1 {
     color: #f0f9ff;
