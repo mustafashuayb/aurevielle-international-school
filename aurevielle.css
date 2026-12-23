@@ -3,8 +3,21 @@ body {
     color: #e2e8f0;
     margin: 0px;
     min-height: 100vh;
-    max-height: fit-content;
 }
+
+.hero {
+    background-image: 
+        linear-gradient(rgba(7, 26, 47, 0.72), rgba(7, 26, 47, 0.85)),
+        url("images/school.jpg");
+
+    
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 60px 20px;
+    border-bottom: 2px solid #38bdf8;
+}
+
 
 h1 {
     color: #f0f9ff;
