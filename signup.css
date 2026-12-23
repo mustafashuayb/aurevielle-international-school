@@ -4,6 +4,10 @@ body {
     margin: 0px;
 }
 
+a {
+    color: #38bdf8;
+}
+
 div {
     margin: 45px;
     padding: 10px;
@@ -99,13 +103,14 @@ h1 {
 }
 
 .navbar a {
-    color: #e0f2fe;
+    color: #38bdf8;
     text-decoration: none;
     border: 1px solid transparent;
 }
 
 .navbar a:hover {
     color: #38bdf8;
+    text-decoration: underline;
 }
 
 .site-footer {

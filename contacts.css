@@ -5,6 +5,10 @@ body {
     min-height: 100vh;
 }
 
+a {
+    color: #38bdf8;
+}
+
 h1 {
     color: #f0f9ff;
     border: 1px solid #60a5fa;
@@ -40,7 +44,7 @@ p {
 }
 
 p a {
-    color: #7dd3fc;
+    color: #38bdf8;
     text-decoration: none;
     font-weight: bold;
 }
@@ -132,13 +136,14 @@ div {
 }
 
 .navbar a {
-    color: #e0f2fe;
+    color: #38bdf8;
     text-decoration: none;
     border: 1px solid transparent;
 }
 
 .navbar a:hover {
     color: #38bdf8;
+    text-decoration: underline;
 }
 
 .site-footer {
